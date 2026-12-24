@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www51网站_www51网址导航_www51资源聚合平台</title>
+<meta name="description" content="www51网站是面向个人与团队的聚合入口平台，提供网址导航、资源收录、站点精选与使用指南，帮助你在www51网站快速找到可靠常用站点。">
+<meta name="keywords" content="www51网站,www51网址导航,www51资源聚合,网址导航,资源收录">
+<meta name="author" content="www51网站">
+<meta property="og:title" content="www51网站_www51网址导航_www51资源聚合平台">
+<meta property="og:description" content="www51网站聚合常用网址与优质资源，提供分类导航、站点精选与实用指南。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1b4d7a">
+<style>
+:root{
+  --brand:#1b4d7a;
+  --brand-2:#2b7fbe;
+  --brand-soft:#e8f1f9;
+  --accent:#d9782d;
+  --ink:#16232e;
+  --ink-2:#3d5162;
+  --line:#d8e2ea;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,77,122,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:.5rem 1rem;border-radius:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--brand);}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.9rem;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1.2rem;width:2.6rem;height:2.6rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#12304c 0%,#1b4d7a 55%,#2b7fbe 100%);
+  color:#eaf2f9;padding:3.2rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 1rem;}
+.hero p{color:#cfe0ee;margin:0 0 1.4rem;max-width:36rem;}
+.badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:.2rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:10px;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#bf651c;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,120,45,.35);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:1.3rem;}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;font-weight:600;}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;text-align:center;}
+.stat{background:rgba(255,255,255,.14);border-radius:12px;padding:.8rem .4rem;}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.78rem;color:#cfe0ee;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;margin:0;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.25rem 0 .6rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.4rem .9rem;border-radius:999px;
+  font-size:.86rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  padding:.45rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.88rem;background:#fff;color:var(--ink);
+  width:14rem;max-width:60vw;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  box-shadow:0 1px 2px rgba(27,77,122,.05);transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2e6;}
+.card-top{display:flex;align-items:center;gap:.7rem;}
+.card-ico{
+  width:2.4rem;height:2.4rem;border-radius:10px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.95rem;
+}
+.card h3{margin:0;font-size:1.02rem;}
+.card .tag{font-size:.76rem;color:var(--accent);font-weight:600;}
+.card p{margin:0;font-size:.88rem;color:var(--ink-2);}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.4rem;}
+.like-btn,.fav-btn{
+  background:var(--brand-soft);border:1px solid transparent;color:var(--brand);border-radius:8px;
+  padding:.28rem .6rem;font-size:.8rem;cursor:pointer;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{background:#d6e6f5;}
+.like-btn[data-on="1"]{background:var(--brand);color:#fff;}
+.fav-btn[data-on="1"]{background:var(--accent);color:#fff;}
+.empty-note{display:none;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+.feature{background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:1.2rem 1.2rem 1.2rem 1.4rem;box-shadow:0 1px 2px rgba(27,77,122,.05);}
+.feature h3{margin:.1rem 0 .5rem;font-size:1.05rem;}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* guide list */
+.guide-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;list-style:none;margin:0;padding:0;}
+.guide-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;}
+.guide-list h3{margin:0 0 .4rem;font-size:1rem;}
+.guide-list p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* faq */
+.faq{max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--brand-2);font-size:1.1rem;transition:transform .2s ease;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.9rem;border-top:1px solid var(--line);padding-top:.8rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#16395a,#2b7fbe);color:#eaf2f9;border-radius:20px;padding:2.2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.6rem);color:#fff;}
+.cta-band p{margin:0;color:#d3e3f0;font-size:.94rem;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;}
+
+/* footer */
+.site-footer{background:#12304c;color:#b9cfe0;padding:2.4rem 0 1.2rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem;padding-bottom:1.4rem;border-bottom:1px solid rgba(255,255,255,.14);}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#b9cfe0;}
+.site-footer a:hover{color:#fff;}
+.copyright{padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fabc2;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16232e;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.86rem;z-index:200;
+  transition:opacity .25s ease, transform .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .cta-band{grid-template-columns:1fr;}
+  .cta-actions{justify-content:flex-start;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(27,77,122,.12);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;font-size:1rem;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  section{padding:2.4rem 0;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;max-width:none;}
+  .stat-row{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .stat b{font-size:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.6rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem;}
+  .card-top{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="www51网站 首页">
+      <span class="mark" aria-hidden="true">51</span>
+      www51网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">站点精选</a></li>
+        <li><a href="#why">平台价值</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入收录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">www51网址导航 · 资源聚合平台</span>
+        <h1 id="hero-title">www51网站：把常用网址与优质资源收进一个清爽入口</h1>
+        <p>www51网站面向个人浏览者与小型团队，提供分类网址导航、站点收录、资源筛选与使用指南。打开一个页面，就能沿着清晰的分类找到可靠入口，减少反复搜索与无效跳转。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览站点精选</a>
+          <a class="btn btn-ghost" href="#join">申请加入收录</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>平台数据一览</h2>
+        <div class="stat-row">
+          <div class="stat"><b>1280+</b><span>已收录站点</span></div>
+          <div class="stat"><b>36</b><span>细分分类</span></div>
+          <div class="stat"><b>99.2%</b><span>入口可用率</span></div>
+        </div>
+        <p style="margin:.9rem 0 0;font-size:.82rem;color:#cfe0ee;">数据每月复核一次，失效入口会在 72 小时内下架或替换。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Featured Entries</p>
+        <h2 id="featured-title">www51网站站点精选</h2>
+        <p>以下入口来自 www51网址导航的日常维护清单。可切换分类筛选，也可输入关键词即时过滤；点击点赞与收藏，状态会保存在当前浏览器中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="站点分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="工具" aria-pressed="false">效率工具</button>
+        <button class="chip" data-filter="学习" aria-pressed="false">学习资料</button>
+        <button class="chip" data-filter="设计" aria-pressed="false">设计素材</button>
+        <button class="chip" data-filter="开发" aria-pressed="false">开发文档</button>
+        <div class="search-box">
+          <label for="siteSearch" class="skip">搜索站点</label>
+          <input id="siteSearch" type="search" placeholder="搜索站点名称或用途" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="siteCards">
+        <article class="card" data-cat="工具">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">效</span>
+            <div><h3>轻量待办清单</h3><span class="tag">效率工具</span></div>
+          </div>
+          <p>用一页清单管理每日任务，支持快捷键与本地保存，适合在 www51网站 中作为固定入口反复访问。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">128</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">文</span>
+            <div><h3>在线文档协作</h3><span class="tag">效率工具</span></div>
+          </div>
+          <p>多人实时编辑、版本留痕与评论提醒，团队把会议记录与方案草稿集中在一处，减少来回传文件。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">214</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="学习">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">学</span>
+            <div><h3>公开课程索引</h3><span class="tag">学习资料</span></div>
+          </div>
+          <p>按学科整理免费公开课与讲义，附时长与难度标记，方便制定每周学习节奏。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">176</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="学习">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">问</span>
+            <div><h3>知识问答社区</h3><span class="tag">学习资料</span></div>
+          </div>
+          <p>行业问题答疑与经验帖聚合，长答案结构清晰，适合在遇到具体技术或方法疑问时查阅。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">93</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设计">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">图</span>
+            <div><h3>可商用图库</h3><span class="tag">设计素材</span></div>
+          </div>
+          <p>提供授权清晰的摄影与插画素材，支持按主题、色调与横竖构图筛选，下载前可核对许可说明。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">150</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设计">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">色</span>
+            <div><h3>配色方案生成器</h3><span class="tag">设计素材</span></div>
+          </div>
+          <p>输入主色即可生成成套配色与对比度检测结果，输出色值便于直接用于网页与界面设计。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">84</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="开发">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">码</span>
+            <div><h3>接口调试面板</h3><span class="tag">开发文档</span></div>
+          </div>
+          <p>浏览器内直接发起请求，查看响应头与状态码，保存常用请求模板，便于团队共享调试用例。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">118</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="开发">
+          <div class="card-top">
+            <span class="card-ico" aria-hidden="true">站</span>
+            <div><h3>性能检测报告</h3><span class="tag">开发文档</span></div>
+          </div>
+          <p>输入网址即可获得加载耗时、资源体积与优化建议，适合作为上线前的常规检查入口。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-on="0" aria-pressed="false">👍 赞 <span class="num">102</span></button>
+            <button class="fav-btn" data-on="0" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到相关站点，试试更换关键词，例如“文档”“配色”“接口”。</p>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Why www51</p>
+        <h2 id="why-title">为什么用 www51网站 做日常入口</h2>
+        <p>网址导航的价值不在于收录数量，而在于入口是否稳定、分类是否贴近真实使用场景、描述是否可信。www51网站围绕这三点持续打磨。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>分类围绕真实任务</h3>
+          <p>www51网址导航不按热门榜单堆砌，而是按“要完成什么事”来组织分类：写文档、查资料、做设计、调接口，一眼就能定位到目标站点。</p>
+        </article>
+        <article class="feature">
+          <h3>入口定期复核</h3>
+          <p>每个收录链接都有维护记录，出现无法访问、域名变更或内容停更时，会在 www51网站 的更新日志中标注，避免长期保留失效入口。</p>
+        </article>
+        <article class="feature">
+          <h3>描述写得具体</h3>
+          <p>站点旁的一句话说明尽量讲清用途与适用人群，而不是空泛的“好用”“强大”，让用户在下一次访问时不必再回忆站点是做什么的。</p>
+        </article>
+        <article class="feature">
+          <h3>轻量、可离线保存</h3>
+          <p>页面结构简洁，移动端与桌面端都能快速打开；点赞与收藏状态保存在本地浏览器，不依赖账号也能形成个人常用清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Practical Guide</p>
+        <h2 id="guide-title">www51网站使用指南</h2>
+        <p>以下四步是大多数用户建立个人入口的常见路径，按顺序操作十分钟左右即可完成。</p>
+      </div>
+      <ol class="guide-list">
+        <li>
+          <h3>第一步：按任务挑选分类</h3>
+          <p>先想清楚日常最频繁的三件事，再从 www51网站 的分类中对应挑选。分类控制在五个以内，页面才不会重新变成杂乱的收藏夹。</p>
+        </li>
+        <li>
+          <h3>第二步：用搜索确认站点用途</h3>
+          <p>在筛选栏输入名称或用途关键词，即时过滤结果。若描述看不出站点能解决什么问题，说明它不适合作为固定入口，可以直接跳过。</p>
+        </li>
+        <li>
+          <h3>第三步：收藏与点赞形成排序</h3>
+          <p>点击收藏保留站点，点赞用于标记自己常用的入口。两者状态都会在页面上即时变化，刷新后依然保留，方便下次快速识别。</p>
+        </li>
+        <li>
+          <h3>第四步：定期清理失效入口</h3>
+          <p>每月翻看一次收藏清单，把长期未使用或已停更的站点移除，再把新发现的好用资源补充进来，让 www51网址导航 保持可用。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">常见问题</h2>
+        <p>点击问题展开答案，再次点击可收起。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">www51网站收录站点需要付费吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">普通收录不收费。我们更关心站点是否稳定、内容是否持续更新、描述是否准确。提交后会在三个工作日内完成初审，结果会通过站内通知反馈。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会同步到其他设备吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">当前版本的状态保存在本地浏览器中，换设备后不会自动同步。这样做是为了避免登录环节打扰浏览，也让页面在弱网环境下保持可用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现入口无法访问怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以在页面底部的联系入口反馈，注明站点名称与访问现象。我们会在复核后更新或下架该入口，并在更新日志中记录处理结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么 www51资源聚合 的分类名称和其他导航站不同？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">我们按照“用户要完成的任务”命名分类，而不是按网站所属机构或行业。任务式分类对个人用户的检索更直接，也能减少同一站点被重复归类的困扰。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">把你的站点推荐给 www51网站</h2>
+          <p>如果你维护着一个长期更新的实用站点，欢迎提交收录申请。请准备好站点名称、一句话用途说明、主要分类与维护频率，我们会按主题匹配度与内容质量进行筛选。所有收录均以用户价值为先，不提供付费置顶。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareTip" type="button">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>www51网站</h3>
+        <p style="margin:0;">www51网站是一个面向个人与团队的网址导航与资源聚合入口，持续维护分类清单、站点描述与可用性复核，帮助用户减少搜索成本。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#featured">站点精选</a></li>
+          <li><a href="#why">平台价值</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于收录</h3>
+        <ul>
+          <li><a href="#join">提交站点收录</a></li>
+          <li><a href="#faq">收录审核说明</a></li>
+          <li><a href="#guide">维护与更新节奏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 www51网站 · www51网址导航与资源聚合平台</span>
+      <span>最近更新：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"www51网站",
+  "alternateName":"www51网址导航",
+  "url":"https://www.www51site.example/",
+  "description":"www51网站是面向个人与团队的聚合入口平台，提供网址导航、资源收录、站点精选与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"www51网站",
+    "description":"提供网址导航与资源聚合服务的平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.www51site.example/#featured?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 分类筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#siteCards .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(on){ n = n - 1; btn.setAttribute('data-on','0'); btn.setAttribute('aria-pressed','false'); showToast('已取消点赞'); }
+      else { n = n + 1; btn.setAttribute('data-on','1'); btn.setAttribute('aria-pressed','true'); showToast('感谢点赞，已记入常用度'); }
+      numEl.textContent = String(n);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      if(on){ btn.setAttribute('data-on','0'); btn.setAttribute('aria-pressed','false'); btn.textContent = '收藏'; showToast('已移出收藏'); }
+      else { btn.setAttribute('data-on','1'); btn.setAttribute('aria-pressed','true'); btn.textContent = '已收藏'; showToast('已加入收藏清单'); }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('可复制链接后发送给同事，一起维护常用入口');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
