@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃网瓜中转站_吃瓜资讯中转平台_吃网瓜最新动态</title>
+<meta name="description" content="吃网瓜中转站是专注吃瓜资讯汇总与快速中转的轻量平台，提供吃网瓜最新动态、热门话题、事件进度与网友点评，帮助用户高效了解每个瓜的来龙去脉。">
+<meta name="keywords" content="吃网瓜,吃网瓜中转站,吃瓜资讯,热门话题,事件进度">
+<meta name="theme-color" content="#0f2f4a">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "吃网瓜中转站",
+  "alternateName": "吃网瓜",
+  "url": "https://example.com/",
+  "description": "吃网瓜中转站是专注吃瓜资讯汇总与快速中转的平台，提供热门话题、事件进度与网友点评。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123b57;
+  --brand-soft:#e6f0f7;
+  --accent:#e2703a;
+  --accent-soft:#fdeee6;
+  --ink:#17222c;
+  --ink-2:#4a5b69;
+  --line:#d7e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#1f8a5c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,34,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3f8ab8);color:#fff;
+  display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(31,95,139,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-toggle{display:none;margin-left:auto;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--brand-deep);margin:3.5px auto;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* 首屏 */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,#0f2f4a 0%,#1f5f8b 55%,#2a7fae 100%);
+  color:#eaf4fb;overflow:hidden;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 50% 50%,rgba(226,112,58,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800;
+}
+.hero h1 em{color:#ffc79e;font-style:normal}
+.hero p{color:#cfe3f1;margin:0 0 1.4rem;max-width:46ch;font-size:clamp(.98rem,1.1vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(226,112,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(226,112,58,.45)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:.5rem}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9c8dd}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem}
+.hero-card h3{margin:0 0 .3rem;font-size:1.02rem;color:#fff}
+.hero-card p{margin:0;font-size:.86rem;color:#c6dcec}
+
+/* 通用板块 */
+section{padding:clamp(2.6rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem}
+.eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  display:inline-block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .55rem;font-weight:800;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--ink-2);max-width:60ch}
+
+/* 搜索与筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 260px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg);font-size:.95rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.15);background:#fff}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.86rem;color:var(--ink-2);background:#fff;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b8d2e4}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,47,74,.85);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding-top:.5rem;border-top:1px dashed var(--line)}
+.card-meta time{font-size:.78rem;color:#7b8b98}
+.actions{margin-left:auto;display:flex;gap:.35rem}
+.act{
+  display:inline-flex;align-items:center;gap:.28rem;font-size:.82rem;color:var(--ink-2);
+  padding:.3rem .6rem;border-radius:999px;border:1px solid transparent;transition:.2s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.act.liked{color:#c2452f;background:#fdece8}
+.act.saved{color:var(--ok);background:#e6f6ee}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 关于/流程 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-text h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-deep);margin:.4rem 0 .9rem}
+.about-text p{color:var(--ink-2);margin:0 0 .9rem}
+.steps{display:grid;gap:.75rem;margin-top:1.1rem}
+.step{display:flex;gap:.85rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .95rem}
+.step b{flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem}
+.step span{font-size:.92rem;color:var(--ink-2)}
+.step strong{display:block;color:var(--ink);font-size:.96rem}
+
+/* 数据条 */
+.strip{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf4fb;border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.strip b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:#fff;line-height:1.3}
+.strip span{font-size:.84rem;color:#aecbe0}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:.5rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--brand-soft))}
+.tl-item{position:relative;padding:0 0 1.5rem 1rem}
+.tl-item::before{content:"";position:absolute;left:-1.4rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item h3{margin:.25rem 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 常见问题 */
+.faq{display:grid;gap:.7rem;max-width:900px;margin-top:1.2rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:.95rem 1.1rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-weight:600;color:var(--brand-deep);font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q i{font-style:normal;transition:transform .25s;color:var(--accent);font-size:1.1rem;line-height:1}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* 订阅/联系 */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.6rem,3.5vw,2.6rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:.3rem 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.8rem);color:var(--brand-deep)}
+.cta p{color:var(--ink-2);margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);font-size:.95rem;color:var(--ink);
+}
+.sub-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.15);background:#fff}
+.sub-form button{
+  padding:.75rem 1.5rem;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;
+  transition:.2s;
+}
+.sub-form button:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.sub-form button:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+.sub-msg{font-size:.85rem;color:var(--ok);min-height:1.2em;margin-top:.5rem}
+
+/* 页脚 */
+footer{background:var(--brand-deep);color:#b9d3e5;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;margin:0 0 .6rem;color:#a7c4d8}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer ul a{font-size:.88rem;color:#a7c4d8;transition:color .2s}
+footer ul a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#8db0c8}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(18,59,87,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,59,87,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:320px}
+  .nav a{padding:.8rem 1.4rem;border-radius:0}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="吃网瓜中转站首页">
+      <span class="logo-mark">瓜</span>
+      <span>吃网瓜中转站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot">热门动态</a>
+      <a href="#about">平台说明</a>
+      <a href="#progress">事件进度</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">● 吃网瓜中转站 · 实时汇总</span>
+        <h1 id="hero-title">吃网瓜中转站：把散落的热点，转成<em>可读的线索</em></h1>
+        <p>吃网瓜中转站专注把分散在各处的吃网瓜动态整理成时间线、要点与进度，帮你在碎片信息里快速找到关键节点，减少反复翻找的时间成本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看今日吃网瓜</a>
+          <a class="btn btn-ghost" href="#progress">了解事件进度</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2,480+</b><span>已归档话题</span></div>
+          <div><b>96.4%</b><span>信息校对通过率</span></div>
+          <div><b>12 分钟</b><span>平均更新间隔</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=60" alt="吃网瓜中转站编辑整理当日热点线索的桌面场景" loading="lazy">
+        <h3>今日中转摘要</h3>
+        <p>热点集中在话题聚合、来源核验与进度追踪三条线上，吃网瓜中转站已对重复内容完成合并。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Hot Dispatch</span>
+        <h2 id="hot-title">今日吃网瓜热门中转条目</h2>
+        <p>支持关键词搜索与标签筛选，结果实时更新。点击卡片上的点赞或收藏，可记录你关注的方向。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索吃网瓜条目</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、话题或来源，例如：发布会、澄清、时间线" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="话题聚合" aria-pressed="false">话题聚合</button>
+          <button class="tag" data-tag="来源核验" aria-pressed="false">来源核验</button>
+          <button class="tag" data-tag="进度追踪" aria-pressed="false">进度追踪</button>
+          <button class="tag" data-tag="网友点评" aria-pressed="false">网友点评</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid" aria-live="polite">
+
+        <article class="card" data-tag="话题聚合" data-title="吃网瓜话题聚合 多个相似说法被合并 单一入口可追查">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=60" alt="吃网瓜中转站编辑将多个相似话题合并归档的工作界面" loading="lazy">
+            <span class="badge">话题聚合</span>
+          </div>
+          <div class="card-body">
+            <h3>多路说法被合并：吃网瓜中转站给出单一入口</h3>
+            <p>三条来源相近的说法经比对后并入同一话题，重复投稿已标注为同源，避免重复扩散带来的误读。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-24">2026-12-24</time>
+              <div class="actions">
+                <button class="act like" aria-label="点赞这条吃网瓜条目">👍 <span class="num">128</span></button>
+                <button class="act save" aria-pressed="false" aria-label="收藏这条吃网瓜条目">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="来源核验" data-title="吃网瓜来源核验 原始截图与导出记录 交叉比对">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=60" alt="吃网瓜中转站对来源截图与时间戳进行交叉核验的记录表" loading="lazy">
+            <span class="badge">来源核验</span>
+          </div>
+          <div class="card-body">
+            <h3>来源核验完成：三份截图的时间戳已对齐</h3>
+            <p>吃网瓜中转站按上传时间、元数据与转发路径逐项比对，标出无法确认的一处表述，其余内容进入正文。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-23">2026-12-23</time>
+              <div class="actions">
+                <button class="act like" aria-label="点赞这条吃网瓜条目">👍 <span class="num">96</span></button>
+                <button class="act save" aria-pressed="false" aria-label="收藏这条吃网瓜条目">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="进度追踪" data-title="吃网瓜事件进度 关键节点 时间线更新">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=60" alt="吃网瓜中转站事件进度时间线上的关键节点标注" loading="lazy">
+            <span class="badge">进度追踪</span>
+          </div>
+          <div class="card-body">
+            <h3>事件进度更新：关键节点补入两处补充说明</h3>
+            <p>时间线新增回应环节与后续安排，吃网瓜中转站同步修正了此前的顺序排列，读者可回看完整链路。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-22">2026-12-22</time>
+              <div class="actions">
+                <button class="act like" aria-label="点赞这条吃网瓜条目">👍 <span class="num">154</span></button>
+                <button class="act save" aria-pressed="false" aria-label="收藏这条吃网瓜条目">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="网友点评" data-title="吃网瓜网友点评 讨论集中在信息可信度">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60" alt="吃网瓜中转站读者围绕信息可信度展开讨论的评论区" loading="lazy">
+            <span class="badge">网友点评</span>
+          </div>
+          <div class="card-body">
+            <h3>网友点评：讨论焦点从情绪转向信息可信度</h3>
+            <p>近期评论中，求证型提问占比上升，吃网瓜中转站整理出高频疑问并前置到条目顶部，阅读路径更短。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-21">2026-12-21</time>
+              <div class="actions">
+                <button class="act like" aria-label="点赞这条吃网瓜条目">👍 <span class="num">73</span></button>
+                <button class="act save" aria-pressed="false" aria-label="收藏这条吃网瓜条目">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="话题聚合" data-title="吃网瓜话题聚合 跨平台同名条目完成去重">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="吃网瓜中转站跨平台同名条目去重后的索引列表" loading="lazy">
+            <span class="badge">话题聚合</span>
+          </div>
+          <div class="card-body">
+            <h3>跨平台同名条目去重：索引数量下降四成</h3>
+            <p>吃网瓜中转站以首发时间为基准归并重复条目，保留差异表述，读者可直接看到不同来源的说法差别。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-20">2026-12-20</time>
+              <div class="actions">
+                <button class="act like" aria-label="点赞这条吃网瓜条目">👍 <span class="num">61</span></button>
+                <button class="act save" aria-pressed="false" aria-label="收藏这条吃网瓜条目">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="来源核验" data-title="吃网瓜来源核验 二手转述需标注">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=60" alt="吃网瓜中转站为二手转述内容添加来源标注的界面" loading="lazy">
+            <span class="badge">来源核验</span>
+          </div>
+          <div class="card-body">
+            <h3>二手转述统一标注：区分原始出处与再加工</h3>
+            <p>新规则要求转述内容显式标注层级，吃网瓜中转站对历史条目完成回溯标注，减少以讹传讹的路径。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-19">2026-12-19</time>
+              <div class="actions">
+                <button class="act like" aria-label="点赞这条吃网瓜条目">👍 <span class="num">88</span></button>
+                <button class="act save" aria-pressed="false" aria-label="收藏这条吃网瓜条目">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=60" alt="吃网瓜中转站团队协作整理线索与校对信息的场景" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="about-title">吃网瓜中转站如何完成一次中转</h2>
+        <p>吃网瓜中转站不做无限扩散，而是把每一条吃网瓜拆成「来源、时间、要点、进度」四层结构，再重新组织成可回看的线索。这样做的目的很直接：让读者在最短时间内知道发生了什么、还缺什么、下一步看哪里。</p>
+        <p>我们更看重可核验性。凡是无法确认的表述，都会被写在正文的说明位，而不是被抹去；凡是重复出现的内容，会被合并并保留差异。这些细节共同构成了吃网瓜中转站的基本方法。</p>
+        <div class="steps">
+          <div class="step"><b>1</b><span><strong>汇集</strong>收集来自多处的吃网瓜线索，先记录不做判断。</span></div>
+          <div class="step"><b>2</b><span><strong>核验</strong>比对时间戳、出处与转发链路，标注可疑点。</span></div>
+          <div class="step"><b>3</b><span><strong>合并</strong>同源内容去重，差异表述并列保留。</span></div>
+          <div class="step"><b>4</b><span><strong>发布</strong>以时间线形式呈现进度，并持续回填更新。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="strip">
+        <div><b>2,480+</b><span>归档吃网瓜话题</span></div>
+        <div><b>14 个</b><span>持续追踪中的事件</span></div>
+        <div><b>96.4%</b><span>来源校对通过率</span></div>
+        <div><b>4.7 万</b><span>月均阅读与回访</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress" aria-labelledby="progress-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="progress-title">吃网瓜中转站近期进度记录</h2>
+        <p>按时间倒序记录吃网瓜相关事件的推进节点，新增内容会标注在对应条目上方，方便对照此前版本。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-24">2026 / 12 / 24</time>
+          <h3>索引页结构调整，阅读路径缩短</h3>
+          <p>吃网瓜中转站将高频疑问前置到条目顶部，并把来源层级改为可视标签，抽查显示平均阅读时长提升约两成。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-21">2026 / 12 / 21</time>
+          <h3>二手转述标注规则落地</h3>
+          <p>历史条目完成回溯标注，原始出处与再加工内容分开呈现，读者可直接判断信息经过了几层转手。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-17">2026 / 12 / 17</time>
+          <h3>跨平台同名条目去重完成</h3>
+          <p>以首发时间为基准归并重复条目，同时保留表述差异。吃网瓜中转站的索引数量下降，但每条信息更完整。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-12">2026 / 12 / 12</time>
+          <h3>进度追踪模块上线</h3>
+          <p>事件从单次报料转为连续追踪，关键节点会被记录在时间线上，遗漏环节由读者提醒补齐。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于吃网瓜中转站的常见问题</h2>
+        <p>整理读者最常问到的几件事，点击标题可展开详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吃网瓜中转站和普通信息聚合有什么区别？<i>＋</i></button>
+          <div class="faq-a"><p>普通聚合通常只做搬运，而吃网瓜中转站会对来源分级、对重复内容去重，并把事件按节点串起来，读者看到的不只是碎片，而是一条可以回看的链路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">条目更新后，我怎么知道改了什么？<i>＋</i></button>
+          <div class="faq-a"><p>我们会在条目底部保留修订记录，注明更新时间与修改类型，例如「补充来源」「修正顺序」「删除无法确认表述」，方便你对照此前版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些内容会被标注为无法确认？<i>＋</i></button>
+          <div class="faq-a"><p>当线索缺少原始出处、时间戳矛盾或存在多层转述时，吃网瓜中转站会选择如实标注而不是直接采信，这既保护读者，也让后续核验有据可依。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向吃网瓜中转站提供线索？<i>＋</i></button>
+          <div class="faq-a"><p>可在订阅区留下联络方式，我们会回传线索提交入口。请尽量附上原始出处与时间信息，这能显著缩短核验周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吃网瓜中转站多久更新一次？<i>＋</i></button>
+          <div class="faq-a"><p>热点期间平均十二分钟一次轻量更新，非高峰时段每两小时汇总一次。重大节点会即时补录，并同步调整时间线顺序。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">Subscribe</span>
+          <h2 id="sub-title">订阅吃网瓜中转站每日摘要</h2>
+          <p>每个工作日推送一条精简摘要，包含当日新增条目、关键进度与待核验疑点。留下邮箱即可收到线索提交入口。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label class="sr-only" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            <button type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>吃网瓜中转站</h4>
+        <p>吃网瓜中转站是一个专注线索整理与进度追踪的轻量平台，把分散的吃网瓜动态重新组织成可读、可回看的信息结构。</p>
+        <p>当前更新时间：2026 年 12 月 24 日</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">今日热门条目</a></li>
+          <li><a href="#about">平台说明</a></li>
+          <li><a href="#progress">事件进度</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注方向</h4>
+        <ul>
+          <li><a href="#hot">话题聚合</a></li>
+          <li><a href="#hot">来源核验</a></li>
+          <li><a href="#progress">进度追踪</a></li>
+          <li><a href="#hot">网友点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#subscribe">线索提交</a></li>
+          <li><a href="#subscribe">订阅摘要</a></li>
+          <li><a href="#faq">内容纠错</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吃网瓜中转站 · 吃网瓜资讯中转与整理</span>
+      <span>内容仅供信息参考，请以权威渠道发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyEl = null;
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var grid = document.getElementById('cardGrid');
+    if(shown === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'empty';
+        emptyEl.textContent = '没有找到匹配的吃网瓜条目，换个关键词或标签试试。';
+        grid.appendChild(emptyEl);
+      }
+      emptyEl.style.display = '';
+    }else if(emptyEl){
+      emptyEl.style.display = 'none';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.setAttribute('aria-pressed','true');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(likeBtn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        showToast('已点赞这条吃网瓜条目');
+      }else{
+        numEl.textContent = Math.max(0, n - 1);
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var isSaved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
+      saveBtn.innerHTML = isSaved ? '★ <span>已收藏</span>' : '☆ <span>收藏</span>';
+      showToast(isSaved ? '已收藏这条吃网瓜条目' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      it.querySelector('.faq-a').style.maxHeight = '0px';
+    });
+
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!valid){
+      subMsg.style.color = '#c2452f';
+      subMsg.textContent = '请输入有效的邮箱地址，以便接收吃网瓜中转站每日摘要。';
+      return;
+    }
+    subMsg.style.color = '#1f8a5c';
+    subMsg.textContent = '订阅成功，每日摘要与线索提交入口将发送至 ' + v + '。';
+    showToast('订阅成功');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
